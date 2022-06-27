@@ -32,6 +32,9 @@ We now have a reasonable solid solution and it's time to refactor all of the thi
 * Migrate to typer from click
 * Implement mypy static type checking
 * Refactor tests
+* Update included templates to match canonical examples from existing notebooks
+* Update readme
+* Update cc-sphinx-notebook
 
 ## 1.0.0
 * TBD
