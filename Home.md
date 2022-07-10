@@ -3,7 +3,7 @@ Welcome to the sphinx-notebook wiki!
 # Feature Plan
 
 ## 0.9.0
-We now have a reasonable solid solution and it's time to refactor all of the things.
+We now have a reasonably solid solution and it's time to refactor all of the things.
 
 ### Refactor
 
